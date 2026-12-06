@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Naima ❤️</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #ffe0ef, #d9edff, #ffffff);
+    color: #55354c;
+    text-align: center;
+    overflow-x: hidden;
+}
+section {
+    min-height: 100vh;
+    padding: 70px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+h1 {
+    font-size: clamp(35px, 9vw, 65px);
+    color: #e75491;
+    margin-bottom: 20px;
+    animation: glow 2s infinite alternate;
+}
+h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #648acb;
+}
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 650px;
+}
+button {
+    border: none;
+    background: linear-gradient(45deg, #ed78ad, #8ebcff);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 40px;
+    font-size: 17px;
+    margin-top: 25px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #e99bc5;
+}
+button:active {
+    transform: scale(.95);
+}
+@keyframes glow {
+    from { text-shadow: 0 0 5px white; }
+    to { text-shadow: 0 0 25px #f28ebc; }
+}
+/* BALLOONS */
+.balloon {
+    position: fixed;
+    bottom: -120px;
+    width: 45px;
+    height: 60px;
+    border-radius: 50%;
+    animation: floatUp linear infinite;
+    z-index: 1;
+    opacity: .75;
+}
+.balloon::after {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 55px;
+    background: #aaa;
+    top: 60px;
+    left: 22px;
+}
+@keyframes floatUp {
+    to { transform: translateY(-120vh) rotate(15deg); }
+}
+/* HEARTS */
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 22px;
+    animation: heartUp 7s linear infinite;
+    z-index: 2;
+    pointer-events: none;
+}
+@keyframes heartUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+/* CARDS */
+.card {
+    background: rgba(255,255,255,.85);
+    padding: 35px 25px;
+    border-radius: 25px;
+    max-width: 650px;
+    width: 100%;
+    box-shadow: 0 10px 35px #dca9c9;
+    margin: 20px auto;
+}
+.gift {
+    font-size: 90px;
+    cursor: pointer;
+    transition: .5s;
+}
+.gift:hover {
+    transform: scale(1.2) rotate(10deg);
+}
+.hidden {
+    display: none;
+}
+/* CAKE */
+.cake {
+    font-size: 110px;
+    animation: bounce 2s infinite;
+}
+@keyframes bounce {
+    50% { transform: translateY(-15px); }
+}
+/* STARS */
+.star {
+    position: fixed;
+    color: white;
+    font-size: 15px;
+    animation: sparkle 3s infinite alternate;
+    pointer-events: none;
+}
+@keyframes sparkle {
+    from { opacity: .2; transform: scale(.7); }
+    to { opacity: 1; transform: scale(1.4); }
+}
+footer {
+    padding: 35px;
+    background: #f9d7e9;
+}
+</style>
+</head>
+<body>
+<!-- DECORATIONS -->
+<div id="decorations"></div>
+<!-- INTRO -->
+<section id="home">
+<h1>Happy Birthday Naima! 🎀</h1>
+<p>
+Today is a special day because someone special was born.
+A little surprise has been waiting here just for you.
+</p>
+<button onclick="showSection('surprise')">
+Open Your Surprise 🎁
+</button>
+</section>
+<!-- SURPRISE -->
+<section id="surprise">
+<h2>A Little Something For You 💗</h2>
+<div class="card">
+<div class="gift" onclick="openGift()">🎁</div>
+<p>Tap the gift to discover your surprise!</p>
+<div id="giftMessage" class="hidden">
+<h2>Surprise! 🌸</h2>
+<p>
+You deserve happiness, beautiful memories,
+endless smiles and all the wonderful things
+life has to offer.
+</p>
+</div>
+</div>
+
+Continue →
+
+</section>
+<!-- CAKE -->
+<section id="cake">
+<h1>Make A Wish! 🎂</h1>
+<div class="cake">🎂</div>
+<p>
+May this new chapter bring you beautiful opportunities,
+happiness and unforgettable memories.
+</p>
+
+Celebrate! 🎉
+
+<p id="celebration"></p>
+
+One More Surprise 💌
+
+</section>
+<!-- LETTER -->
+<section id="letter">
+<h2>A Birthday Letter For You 💌</h2>
+<div class="card">
+<p>
+Dear Naima,
+<br><br>
+
+Happy Birthday! ❤️
+I hope your day is filled with happiness,
+beautiful moments and genuine smiles.
+May every new day bring you something
+wonderful. Keep believing in yourself,
+keep growing and never stop chasing
+the things that make you happy.
+You deserve a year full of peace,
+success, good health and beautiful memories.
+Once again, Happy Birthday! 🎀
+With lots of good wishes,
+Miru ❤️
+
+</p>
+</div>
+
+Final Surprise ✨
+
+</section>
+<!-- FINAL -->
+<section id="final">
+<h1>For You, Naima! 🌷</h1>
+<div class="card">
+<h2>23 December 💗</h2>
+<p>
+Some days become special because of the people
+who make them memorable.
+<br><br>
+
+I hope this little website brings a smile
+to your face today.
+Stay happy. Stay blessed.
+And have the most beautiful birthday!
+
+</p>
+<h1>❤️ 🎀 🦋</h1>
+</div>
+
+Replay The Surprise ↻
+
+</section>
+<footer>
+Made with ❤️ for Naima
+<br>
+A little birthday surprise by Miru.
+</footer>
+<script>
+/* SECTION NAVIGATION */
+function showSection(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+/* BALLOONS */
+const colors = [
+    "#ff91c5",
+    "#8ecbff",
+    "#ffffff",
+    "#e9a8ed",
+    "#a9d9ff"
+];
+for (let i = 0; i < 25; i++) {
+    let balloon = document.createElement("div");
+    balloon.className = "balloon";
+    balloon.style.left = Math.random() * 100 + "vw";
+    balloon.style.background =
+        colors[Math.floor(Math.random() * colors.length)];
+    balloon.style.animationDuration =
+        (8 + Math.random() * 12) + "s";
+    balloon.style.animationDelay =
+        Math.random() * 10 + "s";
+    document.body.appendChild(balloon);
+}
+/* FLOATING HEARTS */
+function createHeart() {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = ["❤️","💗","💕","🦋","✨"][
+        Math.floor(Math.random() * 5)
+    ];
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration =
+        (5 + Math.random() * 5) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 10000);
+}
+setInterval(createHeart, 500);
+/* GIFT OPENING */
+function openGift() {
+    document.querySelector(".gift").innerHTML = "🎉";
+    document.getElementById("giftMessage")
+        .classList.remove("hidden");
+}
+/* CELEBRATION */
+function celebrate() {
+    document.getElementById("celebration").innerHTML =
+        "🎊 HAPPY BIRTHDAY NAIMA! 🎊";
+    for (let i = 0; i < 70; i++) {
+        let confetti = document.createElement("div");
+        confetti.innerHTML = ["🎉","✨","💗","🎊"][
+            Math.floor(Math.random() * 4)
+        ];
+        confetti.style.position = "fixed";
+        confetti.style.left = Math.random() * 100 + "vw";
+        confetti.style.top = "-30px";
+        confetti.style.fontSize = "25px";
+        confetti.style.zIndex = "9999";
+        confetti.style.transition = "transform 3s linear";
+        document.body.appendChild(confetti);
+        setTimeout(() => {
+            confetti.style.transform =
+                "translateY(110vh) rotate(720deg)";
+        }, 50);
+        setTimeout(() => confetti.remove(), 3500);
+    }
+}
+/* SPARKLES */
+for (let i = 0; i < 35; i++) {
+    let star = document.createElement("div");
+    star.className = "star";
+    star.innerHTML = "✦";
+    star.style.left = Math.random() * 100 + "vw";
+    star.style.top = Math.random() * 100 + "vh";
+    document.body.appendChild(star);
+}
+</script>
+</body>
+</html>
